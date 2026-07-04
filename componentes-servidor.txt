@@ -1,0 +1,21 @@
+//COMPONENTES-SERVIDOR//
+
+SISTEMA OPERATIVO:Es la base de software que gestiona el hardware de la maquina y proporciona los recursos
+necesarios como la memoria, CPU, red. Actúa como el entorno donde residen y se ejecutan tanto
+Node.js como cualquier otra aplicación de la computadora.
+
+NODE. JS:Es un entorno de ejecución que permite correr código JavaScript fuera del navegador,
+directamente en el servidor. Traduce el código de la aplicación a lenguaje máquina y le da
+las cualidades para manejar archivos, redes y peticiones HTTP de forma rápida.
+
+APLICACIÓN SERVER.JS:Es el archivo de texto donde se escriben las instrucciones y la lógica de tu algoritmo usando
+Express. Define qué rutas existen (como / o /estado) y cómo debe responder el servidor
+cada vez que un usuario interactúa con ellas.
+
+PUERTO:Es un punto final de comunicación numérico en este caso, el 3000 que sirve para canalizar el
+tráfico de red en tu máquina. Funciona como el número de "apartamento" dentro del edificio (la IP)
+para que las peticiones web sepan exactamente a qué aplicación deben dirigirse.
+
+LOGS:Son los registros de texto impresos en la consola (como console.log) que documentan los eventos
+y el historial del sistema. Sirven como la bitácora del desarrollador para verificar que el
+servidor inició bien o para rastrear errores cuando algo falla.

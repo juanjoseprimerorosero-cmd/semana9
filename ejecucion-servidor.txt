@@ -1,0 +1,17 @@
+Al ejecutar node server.js se mostrara en la terminal:
+
+Servidor ejecutándose en puerto 3000
+
+El método app.listen(3000) abre un canal en el puerto 3000
+en la maquina local y el servidor se queda a la espera de
+alguna peticion de HTTP
+
+Al usar /estado el navegador envía una petición HTTP de tipo GET al servidor
+Express toma la peticion y busca la ruta que coincida con /estado y
+ejecuta la función callback, mostrandonos esto en pantalla:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+
